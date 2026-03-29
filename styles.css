@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.Titlebar {
+    background-color: #ffffff;
+    color: #000000;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.titlelogo{
+    width: 400px;
+    height: 60px;
+}
+.logo{
+    background-image: url("https://d2xe8shibzpjog.cloudfront.net/logo/makaut-logo_16092022.png");
+    background-size: contain;
+    border-radius: 20%;
+    background-repeat: no-repeat;
+    
+    height: 60px;
+    width:100%;
+    max-width: 300px;
+    background-position: center;
+    margin-left: 0;
+}
+.titletext{
+    height: 40px;
+    margin-left: auto;
+    
+}
+.text{
+    font-size: 14px;
+    color: #424040;
+    opacity: 0.8;
+    font-weight: 500;
+    word-spacing: 3px;
+    padding-top: 10px;
+    padding-right: 10px;
+}
+.bar{
+    background-color: #444444;
+    height: 50px;
+    width: 100%;
+}
+.main{
+    min-height: 300px;
+    padding: 20px;
+}
+.inner{
+    height: 80%;
+    border: #c9c5c5 1px solid;
+    
+}
+.search
+{
+    width:100%;
+    height: 40px;
+    background-color: #444444;
+    color: #ffffff;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+.searchurresult{
+    margin-left: 20px;
+}
+.form{
+    padding: 20px;
+}
+.row1{
+    display: flex;
+    gap: 90px;
+    margin-bottom: 20px;
+}
+.semester{
+    display: inline-block;
+}
+.inputgrp, .semesterinputgrp{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.inputgrp label, .semesterinputgrp label{
+    font-size: 14px;
+    color: #333333;
+}
+.inputgrp input, .semesterinputgrp select{
+    width: 300px;
+    height: 30px;
+    padding: 5px;
+    color: #555;
+    border: 1px solid #555;
+    outline: none;
+    border-radius: 4px;
+}
+.row2{
+    display: flex;
+    gap: 20px;
+    height: 40px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+}
+.btn, .provisional{
+    width: 150px;
+    background-color:#ebb729;
+    color: #ffffff;
+    font-weight: 200;   
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover, .provisional:hover{
+    background-color: #ebb729ad;
+        transform: scale(1.02);
+}
+
+.fa-solid.fa-magnifying-glass{
+    margin-right: 8px;
+}
+.reset{
+    width: 70px;
+    background-color: #ff0000ad;
+    color: #ffffff;
+    font-weight: 200;
+    border-radius: 4px;
+    margin-right: 20px;
+    border: none;
+    cursor: pointer;
+      transition: transform 0.1s ease;
+}
+.reset:hover{
+    background-color: #ff000057;
+        transform: scale(1.02);
+    
+}
+span{
+    font-size: 14px;
+    color: #fc0000;
+}
+.footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #a50000;
+    color: #ffffff;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    padding: 20px;
+}
+.footer label{
+    color: #5db2ff;
+    font-weight: 500;}
+    
+@media (max-width: 765px) {
+    .row1 {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .inputgrp input, .semesterinputgrp select {
+        width: 100%;
+    }
+    
+}
+@media (max-width: 600px) {
+
+        .text {
+            font-size: 12px;
+            padding: 5px;
+            text-align: center;
+        }
+}
+@media (max-width: 400px) {
+    .footer{
+        font-size: 11px;
+        padding: 20px;
+        text-align: center;
+    }
+    .btn, .provisional {
+        font-size: smaller;
+        width: 100%;
+    }
+    .reset {
+            width: 100%;
+            font-size: 11px;
+        }
+}
+input:invalid {
+    border-color: #ffc400;
+}
+select:invalid, input:invalid {
+    border: 1px solid #ffc400;
+}
+select:valid, input:valid {
+    border: 1px solid #555;
+}

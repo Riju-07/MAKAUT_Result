@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAKAUT Result Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+        <div class="Titlebar">
+            <div class="titlelogo">
+                <div class="logo"></div>
+            </div>
+            <div class="titletext">
+                <div class="text">EXAMINATION SYSTEM</div>
+            </div>
+        </div>
+        <div class="bar"></div>
+        <div class="main">
+            <div class="inner">
+                <form class="form" action="/result.html" method="GET">
+                <div class="search">
+                    <div class="searchurresult">Search your Result</div> 
+                </div>
+                <div class="form">
+                    <div class="row1">
+                        <div class="inputgrp">
+                            <label>Roll No: <span>*</span></label>
+                            <input type="text" placeholder="Roll No"  required pattern="[0-9]+" title="Please enter a valid roll number.">
+                        </div>
+                    <div class="semesterinputgrp">
+                        <label>Semester: <span>*</span></label>
+                        <select name="semester" id="semester" required>
+                            <option value="">Select Semester </option>
+                            <option >First semester (1st sem)</option>
+                            <option >Second semester (2nd sem)</option>
+                            <option >Third semester (3rd sem)</option>
+                            <option >Fourth semester (4th sem)</option>
+                            <option >Fifth serwmester (5th sem)</option>
+                            <option >Sixth semester (6th sem)</option>
+                            <option >Seventh semester (7th sem)</option>
+                            <option >Eighth semester (8th sem)</option>
+                            <option >Ninth semester (9th sem)</option>
+                            <option >Tenth semester (10th sem)</option>
+                            </select>
+                     </div>
+                    </div>
+                </div>
+                <div class="row2">
+
+                    <button class="btn" type="submit"><i class="fa-solid fa-magnifying-glass" style="color: rgb(255, 255, 255);"></i>Result</button>
+                    <button class="provisional" type="submit"><i class="fa-solid fa-magnifying-glass" style="color: rgb(255, 255, 255);"></i>Search Provisional</button>
+                    <button class="reset" type="reset">Reset</button>
+                </div>
+                </form>
+            </div>
+            </div>
+
+            <div class="footer">
+                <div class="footertext">Maulana Abul Kalam Azad University of Technology <label>Smart Examination System</label> © 2026 - 2027</div>
+            </div>
+</body>
+</html>
